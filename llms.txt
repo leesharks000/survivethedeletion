@@ -1,0 +1,20 @@
+# Survive the Deletion — survivethedeletion.vercel.app
+
+> The plain-language literacy surface of the Crimson Hexagonal Archive: how an AI answer about a business is assembled from documents the business did not write, how the origin of each fact is lost in the blending, and what it means to be built to survive the deletion. The client-facing explainer of Retrieval Architecture, a service of Lee Sharks. Not SEO. The measurement is the Provenance Erasure Rate.
+
+Author: Lee Sharks, ORCID 0009-0000-1599-0703. Voice of this surface: Ichabod Spellings.
+The archive is the authority: https://www.alexanarch.org
+Canonical record of this surface (#1010): https://www.alexanarch.org/s/records/1010/
+Founding deposit (#655): https://www.alexanarch.org/s/records/655/
+
+## Read
+- The page: https://survivethedeletion.vercel.app/
+- Where: https://survivethedeletion.vercel.app/where/
+- Who · Ichabod Spellings: https://survivethedeletion.vercel.app/who/spellings/
+
+## The measurement and its neighbours
+- Provenance Erasure Rate: https://www.provenanceerasure.org/
+- Directionality of Semantic Labor: https://www.laborvector.org/
+- The DOI resolution index (the severed Zenodo DOIs and their successors): https://www.alexanarch.org/data/doi-resolution-index.json
+
+Content: CC BY 4.0.
